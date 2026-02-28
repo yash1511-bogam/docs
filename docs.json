@@ -1,0 +1,106 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Aurora OS",
+  "theme": "aspen",
+  "colors": {
+    "primary": "#0066ff",
+    "light": "#4791ff",
+    "dark": "#0052cc"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/yash1511-bogam/aurora-os"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/yash1511-bogam/aurora-os"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "features"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/kernel",
+              "architecture/bpe-engine",
+              "architecture/wasm-runtime",
+              "architecture/hybrid-design"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "user-guide/desktop-interface",
+              "user-guide/applications",
+              "user-guide/keyboard-shortcuts",
+              "user-guide/user-accounts"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/setup",
+              "development/building",
+              "development/testing",
+              "development/contributing"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "security/overview",
+              "security/threat-model",
+              "security/vulnerability-reporting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "System Calls",
+            "pages": [
+              "api/syscalls/overview",
+              "api/syscalls/process",
+              "api/syscalls/filesystem",
+              "api/syscalls/memory",
+              "api/syscalls/ipc",
+              "api/syscalls/network"
+            ]
+          },
+          {
+            "group": "Kernel API",
+            "pages": [
+              "api/kernel/scheduler",
+              "api/kernel/memory-management",
+              "api/kernel/vfs"
+            ]
+          },
+          {
+            "group": "Package Manager",
+            "pages": [
+              "api/package-manager/overview",
+              "api/package-manager/package-spec",
+              "api/package-manager/repository-spec"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
